@@ -2,7 +2,7 @@
 
 
 def bubble_sort(arr):
-    """Sort a mutable sequence in ascending order in place."""
+    """Sort a mutable sequence in ascending 1order in place."""
     n = len(arr)
 
     for end in range(n - 1, 0, -1):
